@@ -49,3 +49,6 @@
 2. Open PhpStorm Terminal and run this command `xrefcore-compiler --prepare-project` (in Windows you may have some issues. Check above). It will create Main class and symlink to xRefCore API. RUN THIS COMMAND ONLY ONCE WHEN YOUR PROJECT JUST CREATED!!!
 3. Now in your project is another one folder `MyFirstApp`. We need to move into it. Input `cd MyFirstApp` in your terminal.
 4. Build your application. Use `xrefcore-compiler --build`. At first build, you have to fill application data, then save it to your project
+
+## Review xRefCore documentation
+on [xrefcore.ru](http://xrefcore.ru)
