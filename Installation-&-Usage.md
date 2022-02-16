@@ -1,0 +1,51 @@
+## System requirements
+* PHP 7.4 or above
+* Installed and enabled `sockets` extension
+* Parameter `phar.readonly` is Off
+
+## Installation
+**Download script-installer (`install.ps1` for Windows (PowerShell), `install.sh` for Linux). Run script. It will download, install and configure xRefCoreCompiler.**
+
+### Probably issues:
+* PHP was not found. It means that script can't recognize `php` command.
+
+    **Solution for Windows**<br>
+    _Add `php.exe` to your Path variable. If you don't know how, google for "windows add exe to path variable". Then open `cmd.exe` and input `php -v`. If you did everything right, you will see something like that:_
+    ```
+    PHP 7.4.11 (cli) (built: Sep 29 2020 13:18:06) ( ZTS Visual C++ 2017 x64 )
+    Copyright (c) The PHP Group
+    Zend Engine v3.4.0, Copyright (c) Zend Technologies
+    ```
+
+    **Solution for Linux**<br>
+    _99% that there is no `/usr/bin/php` binary file. You have to create symlink `/usr/bin/php` to `/path/to/your/php` or just move it. Then check it `php -v`_
+
+* I have two or more installed PHP version, but script is using default PHP
+
+    **Solution for Windows**<br>
+    No solution yet.
+
+    **Solution for Linux**<br>
+    Just run installation script and specify desired PHP-version. Example: `./install.sh --php 7.4`. IMPORTANT! Path to binary file or symlink on it must be `/usr/bin/php7.4`
+
+* I can't use `xrefcore-compiler --prepare-project` on Windows
+
+    **Explanation**<br>
+    Because of a Windows security policy, you are not allowed to create symlinks in non-administrator mode.
+
+    **Solution**<br>
+    There is a three ways:<br>
+    **1**. Allow users to create symlinks in Windows Security Policy Settings. But unfortunately, this will not have an effect on administrative accounts. They will still be able to create character links only in Administrator mode<br>
+    **2**. Add flag to run `php.exe` always in Admin-mode via `regedit`. Google for `windows 10 run exe always as administrator regedit`.<br>
+    **3**. Create in project a batch file, write to it this:<br>
+    ```
+    cd C:\path\to\your\projects\ProjectName
+    xrefcore-compiler --prepare-project
+    ```
+    ...and run it as Administrator.
+
+## Usage
+1. Create PhpStorm project (in this tutorial we're created project `MyFirstApp`)
+2. Open PhpStorm Terminal and run this command `xrefcore-compiler --prepare-project` (in Windows you may have some issues. Check above). It will create Main class and symlink to xRefCore API. RUN THIS COMMAND ONLY ONCE WHEN YOUR PROJECT JUST CREATED!!!
+3. Now in your project is another one folder `MyFirstApp`. We need to move into it. Input `cd MyFirstApp` in your terminal.
+4. Build your application. Use `xrefcore-compiler --build`. At first build, you have to fill application data, then save it to your project
