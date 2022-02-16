@@ -1,3 +1,5 @@
+**xRefCore** is a simple framework to create PHP CLI application. It has some tools which could may help you to create your application! The basic principle of the framework is the use of OOP.
+
 ## System requirements
 * PHP 7.4 or above
 * Installed and enabled `sockets` extension
@@ -52,3 +54,6 @@
 
 ## Review xRefCore documentation
 on [xrefcore.ru](http://xrefcore.ru)
+
+## Examples
+[https://github.com/mamayadesu/xRefCore/wiki/xRefCore-Examples](https://github.com/mamayadesu/xRefCore/wiki/xRefCore-Examples)
