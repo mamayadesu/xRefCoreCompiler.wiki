@@ -4,7 +4,7 @@
 * Parameter `phar.readonly` is Off
 
 ## Installation
-**Download script-installer (`install.ps1` for Windows (PowerShell), `install.sh` for Linux). Run script. It will download, install and configure xRefCoreCompiler.**
+**Download script-installer (`install.ps1` for Windows (PowerShell), `install.sh` for Linux) from [repository](https://github.com/mamayadesu/xRefCoreCompiler/tree/main/INSTALLATION%20SCRIPTS). Run script. It will download, install and configure xRefCoreCompiler.**
 
 ### Probably issues:
 * PHP was not found. It means that script can't recognize `php` command.
