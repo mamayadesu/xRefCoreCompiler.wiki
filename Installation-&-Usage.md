@@ -47,7 +47,7 @@
     ...and run it as Administrator.
 
 * I run `xrefcore-compiler --prepare-project`, but it creates an invalid symlink.<br>
-    _Go to your home directory. If there is no `.xRefCoreCompiler` (pay attention on dot in folder name), then create it, run `xrefcore-compiler --configure`. Go to your project, delete an invalid symlink and try `xrefcore-compiler --prepare-project` again._
+    _Go to your home directory. If there is no `.xRefCoreCompiler` folder (pay attention on dot in folder name), then create it, run `xrefcore-compiler --configure`. Go to your project, delete an invalid symlink and try `xrefcore-compiler --prepare-project` again._
 
 ## Usage
 1. Create PhpStorm project (in this tutorial we're created project `MyFirstApp`)
