@@ -28,7 +28,7 @@
     No solution yet.
 
     **Solution for Linux**<br>
-    Just run installation script and specify desired PHP-version. Example: `./install.sh --php 7.4`. IMPORTANT! Path to binary file or symlink on it must be `/usr/bin/php7.4`
+    Just run installation script and specify desired PHP-version. Example: `./install.sh --php /usr/bin/php7.4`. IMPORTANT! Path to binary file or symlink on it must be `/usr/bin/php7.4`
 
 * I can't use `xrefcore-compiler --prepare-project` on Windows
 
