@@ -38,7 +38,7 @@
 
     **Solution**<br>
     There is a three ways:<br>
-    **1**. If you're using PhpStorm, just launch it with admin privileges.
+    **1**. If you're using PhpStorm, just launch it with admin privileges.<br>
     **2**. Allow users to create symlinks in Windows Security Policy Settings. But unfortunately, this will not have an effect on administrative accounts. They will still be able to create character links only in Administrator mode<br>
     **3**. Add flag to run `php.exe` always in Admin-mode via `regedit`. Google for `windows 10 run exe always as administrator regedit`.<br>
     **4**. Create in project a batch file, write to it this:<br>
