@@ -58,6 +58,8 @@
 4. Start your coding in `Program/Main.php`
 4. Build your application. Use `xrefcore-compiler --build`. At first build, you have to fill application data, then save it to your project
 
+https://www.youtube.com/watch?v=7ymvlF0MSYA
+
 ## Review xRefCore documentation
 on [xrefcore.ru](http://xrefcore.ru)
 
