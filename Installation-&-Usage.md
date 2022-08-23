@@ -34,7 +34,7 @@
 * I can't use `xrefcore-compiler --prepare-project` on Windows
 
     **Explanation**<br>
-    Because of a Windows security policy, you are not allowed to create symlinks in non-administrator mode.
+    Because of a Windows security policy, you are not allowed to create symlinks in non-administrator mode. xRefCoreCompiler creates a symblink to the xRefCore API in your PhpStorm project for prompts. If you are not using PhpStorm, but, for example, you are using a simple text editor, you may not read the solution to the problem.
 
     **Solution**<br>
     There is a three ways:<br>
