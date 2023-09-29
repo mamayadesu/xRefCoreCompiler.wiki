@@ -1,4 +1,4 @@
-**xRefCore** is a simple framework to create PHP CLI applications. It has some tools which could may help you to create your application, such as multithreading, HTTP-server, asynchronous tasks, pseudo GUI and etc. The basic principle of the framework is the use of OOP.<br>
+**xRefCore** is a simple framework to create PHP CLI applications. It has some tools which could may help you to create your application, such as multithreading, HTTP-server, asynchronous tasks, pseudo GUI and etc.<br>
 **xRefCoreCompiler** builds the application from your source code.
 
 ## System requirements
